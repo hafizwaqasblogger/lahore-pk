@@ -1,0 +1,22 @@
+{
+  "name": "Lahore.pk — لاہور سٹی پورٹل",
+  "short_name": "Lahore.pk",
+  "description": "لاہور پاکستان کا مکمل ڈیجیٹل سٹی پورٹل: کاروباری ڈائریکٹری، تاریخ، سیاحت، تعلیم، صحت، خبریں، اوقاتِ نماز اور ایمرجنسی نمبرز",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F8F5EF",
+  "theme_color": "#963B32",
+  "lang": "ur-PK",
+  "dir": "rtl",
+  "categories": ["news", "lifestyle", "travel", "utilities"],
+  "icons": [
+    {
+      "src": "assets/logo.svg",
+      "sizes": "120x120 192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Lahore.pk Logo">
+  <defs>
+    <linearGradient id="lhrGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2BA68"/>
+      <stop offset="100%" stop-color="#C69A4B"/>
+    </linearGradient>
+    <linearGradient id="lhrCrimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A84339"/>
+      <stop offset="100%" stop-color="#702B25"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Shield / Mughal Arch Frame -->
+  <rect x="6" y="6" width="108" height="108" rx="24" fill="url(#lhrCrimson)" stroke="url(#lhrGold)" stroke-width="4"/>
+  <!-- Inner Decorative Border -->
+  <rect x="13" y="13" width="94" height="94" rx="18" fill="none" stroke="url(#lhrGold)" stroke-width="1.2" opacity="0.55"/>
+  <!-- Stylized Minar-e-Pakistan / Badshahi Mosque Silhouette -->
+  <g fill="url(#lhrGold)">
+    <!-- Central Dome -->
+    <path d="M60 27 C49 34 45 43 45 52 L75 52 C75 43 71 34 60 27 Z"/>
+    <!-- Spire -->
+    <rect x="58.5" y="19" width="3" height="10" rx="1.5"/>
+    <circle cx="60" cy="18" r="2.6"/>
+    <!-- Left Dome -->
+    <path d="M37 40 C31 44 29 49 29 54 L45 54 C45 49 43 44 37 40 Z"/>
+    <!-- Right Dome -->
+    <path d="M83 40 C77 44 75 49 75 54 L91 54 C91 49 89 44 83 40 Z"/>
+    <!-- Left Minaret -->
+    <rect x="20" y="34" width="5.5" height="44" rx="1.5"/>
+    <polygon points="22.75,26 19,34 26.5,34"/>
+    <!-- Right Minaret -->
+    <rect x="94.5" y="34" width="5.5" height="44" rx="1.5"/>
+    <polygon points="97.25,26 93.5,34 101,34"/>
+    <!-- Mosque Base & Mughal Arch -->
+    <path d="M26 55 L94 55 L94 79 L72 79 L72 68 C72 62 66.5 58 60 58 C53.5 58 48 62 48 68 L48 79 L26 79 Z"/>
+    <!-- Base Plinth -->
+    <rect x="18" y="81" width="84" height="5" rx="2.5"/>
+    <!-- Brand Mark LHR -->
+    <text x="60" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="2" fill="#FFFFFF">LAHORE.PK</text>
+  </g>
+</svg>
